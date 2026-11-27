@@ -22,8 +22,7 @@
         "mult_gen_0": "",
         "fir_compiler_0": "",
         "xlconstant_0": "",
-        "xlslice_1": "",
-        "xlslice_0": ""
+        "xlslice_1": ""
       }
     },
     "ports": {
@@ -484,10 +483,10 @@
                 "value": "true"
               },
               "Output_Rounding_Mode": {
-                "value": "Full_Precision"
+                "value": "Convergent_Rounding_to_Even"
               },
               "Output_Width": {
-                "value": "48"
+                "value": "16"
               },
               "Quantization": {
                 "value": "Integer_Coefficients"
@@ -514,26 +513,6 @@
               },
               "DIN_TO": {
                 "value": "16"
-              },
-              "DOUT_WIDTH": {
-                "value": "16"
-              }
-            }
-          },
-          "xlslice_0": {
-            "vlnv": "xilinx.com:ip:xlslice:1.0",
-            "xci_name": "design_dds_xlslice_0_0",
-            "xci_path": "ip\\design_dds_xlslice_0_0\\design_dds_xlslice_0_0.xci",
-            "inst_hier_path": "Demodulator/xlslice_0",
-            "parameters": {
-              "DIN_FROM": {
-                "value": "47"
-              },
-              "DIN_TO": {
-                "value": "32"
-              },
-              "DIN_WIDTH": {
-                "value": "48"
               },
               "DOUT_WIDTH": {
                 "value": "16"
@@ -585,16 +564,10 @@
               "xlslice_1/Din"
             ]
           },
-          "xlslice_0_Dout": {
-            "ports": [
-              "xlslice_0/Dout",
-              "AM_out"
-            ]
-          },
           "fir_compiler_0_m_axis_data_tdata": {
             "ports": [
               "fir_compiler_0/m_axis_data_tdata",
-              "xlslice_0/Din"
+              "AM_out"
             ]
           }
         }

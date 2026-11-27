@@ -4,7 +4,7 @@ Running: C:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto a3b676c845
 Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
-WARNING: [VRFC 10-5021] port 's_axis_data_tready' is not connected on this instance [C:/Users/ASUS/Xilinx_project/my_sim/Viv_sim/my_sim/mySim.gen/sources_1/bd/design_dds/sim/design_dds.v:39]
+WARNING: [VRFC 10-5021] port 's_axis_data_tready' is not connected on this instance [C:/Users/ASUS/Xilinx_project/my_sim/Viv_sim/my_sim/mySim.gen/sources_1/bd/design_dds/sim/design_dds.v:38]
 Completed static elaboration
 Starting simulation data flow analysis
 WARNING: [XSIM 43-4099] "C:/Users/ASUS/Xilinx_project/my_sim/Viv_sim/my_sim/carrier_scale.v" Line 4. Module carrier_scale doesn't have a timescale but at least one module in design has a timescale.
@@ -220,11 +220,18 @@ Compiling architecture synth of entity fir_compiler_v7_2_15.delay [\delay(c_dela
 Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(mask="11111111111111111...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.calc [\calc(c_xdevicefamily="zynq",c_p...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.addsub_mult_add [\addsub_mult_add(c_xdevicefamily...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(mask="11111111111111111...]
+Compiling architecture synth of entity fir_compiler_v7_2_15.calc [\calc(c_xdevicefamily="zynq",c_p...]
+Compiling architecture synth of entity fir_compiler_v7_2_15.addsub_mult_add [\addsub_mult_add(c_xdevicefamily...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.delay [\delay(c_delay_len=3,c_xdevicefa...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.addsub_mult_add [\addsub_mult_add(c_xdevicefamily...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.delay [\delay(c_delay_len=0,c_xdevicefa...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.addsub_mult_add [\addsub_mult_add(c_xdevicefamily...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.delay [\delay(c_delay_len=0,c_xdevicefa...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(mask="11111111111111111...]
+Compiling architecture synth of entity fir_compiler_v7_2_15.calc [\calc(c_xdevicefamily="zynq",c_p...]
+Compiling architecture synth of entity fir_compiler_v7_2_15.addsub_mult_add [\addsub_mult_add(c_xdevicefamily...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(mask="11111111111111111...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.calc [\calc(c_xdevicefamily="zynq",c_p...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.addsub_mult_add [\addsub_mult_add(c_xdevicefamily...]
 Compiling architecture synth of entity fir_compiler_v7_2_15.addsub_mult_add [\addsub_mult_add(c_xdevicefamily...]
@@ -256,8 +263,6 @@ Compiling architecture xilinx of entity mult_gen_v12_0_16.mult_gen_v12_0_16 [\mu
 Compiling architecture design_dds_mult_gen_0_3_arch of entity xil_defaultlib.design_dds_mult_gen_0_3 [design_dds_mult_gen_0_3_default]
 Compiling module xlconstant_v1_1_7.xlconstant_v1_1_7_xlconstant(CON...
 Compiling module xil_defaultlib.design_dds_xlconstant_0_0
-Compiling module xlslice_v1_0_2.xlslice_v1_0_2_xlslice(DIN_WIDTH...
-Compiling module xil_defaultlib.design_dds_xlslice_0_0
 Compiling module xlslice_v1_0_2.xlslice_v1_0_2_xlslice(DIN_FROM=...
 Compiling module xil_defaultlib.design_dds_xlslice_1_1
 Compiling module xil_defaultlib.Demodulator_imp_1DSD5LK

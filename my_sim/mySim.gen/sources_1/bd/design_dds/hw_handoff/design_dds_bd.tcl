@@ -313,8 +313,8 @@ proc create_hier_cell_Demodulator { parentCell nameHier } {
    CONFIG.Data_Width {32} \
    CONFIG.Filter_Architecture {Systolic_Multiply_Accumulate} \
    CONFIG.Has_ARESETn {true} \
-   CONFIG.Output_Rounding_Mode {Full_Precision} \
-   CONFIG.Output_Width {48} \
+   CONFIG.Output_Rounding_Mode {Convergent_Rounding_to_Even} \
+   CONFIG.Output_Width {16} \
    CONFIG.Quantization {Integer_Coefficients} \
    CONFIG.Sample_Frequency {100} \
  ] $fir_compiler_0
@@ -330,15 +330,6 @@ proc create_hier_cell_Demodulator { parentCell nameHier } {
   # Create instance: xlconstant_0, and set properties
   set xlconstant_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_0 ]
 
-  # Create instance: xlslice_0, and set properties
-  set xlslice_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:xlslice:1.0 xlslice_0 ]
-  set_property -dict [ list \
-   CONFIG.DIN_FROM {47} \
-   CONFIG.DIN_TO {32} \
-   CONFIG.DIN_WIDTH {48} \
-   CONFIG.DOUT_WIDTH {16} \
- ] $xlslice_0
-
   # Create instance: xlslice_1, and set properties
   set xlslice_1 [ create_bd_cell -type ip -vlnv xilinx.com:ip:xlslice:1.0 xlslice_1 ]
   set_property -dict [ list \
@@ -350,12 +341,11 @@ proc create_hier_cell_Demodulator { parentCell nameHier } {
   # Create port connections
   connect_bd_net -net aclk_0_1 [get_bd_pins aclk_0] [get_bd_pins fir_compiler_0/aclk] [get_bd_pins mult_gen_0/CLK]
   connect_bd_net -net carrier_scale_0_dout [get_bd_pins sin_1M] [get_bd_pins mult_gen_0/A]
-  connect_bd_net -net fir_compiler_0_m_axis_data_tdata [get_bd_pins fir_compiler_0/m_axis_data_tdata] [get_bd_pins xlslice_0/Din]
+  connect_bd_net -net fir_compiler_0_m_axis_data_tdata [get_bd_pins AM_out] [get_bd_pins fir_compiler_0/m_axis_data_tdata]
   connect_bd_net -net mult_gen_0_P [get_bd_pins sin_modu] [get_bd_pins xlslice_1/Din]
   connect_bd_net -net mult_gen_0_P1 [get_bd_pins fir_compiler_0/s_axis_data_tdata] [get_bd_pins mult_gen_0/P]
   connect_bd_net -net rst_n_1 [get_bd_pins rst_n] [get_bd_pins fir_compiler_0/aresetn]
   connect_bd_net -net xlconstant_0_dout [get_bd_pins fir_compiler_0/s_axis_data_tvalid] [get_bd_pins xlconstant_0/dout]
-  connect_bd_net -net xlslice_0_Dout [get_bd_pins AM_out] [get_bd_pins xlslice_0/Dout]
   connect_bd_net -net xlslice_1_Dout [get_bd_pins mult_gen_0/B] [get_bd_pins xlslice_1/Dout]
 
   # Restore current instance

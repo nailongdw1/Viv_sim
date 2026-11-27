@@ -19,6 +19,5 @@ xlconstant_v1_1_vl_rfs.v,verilog,xlconstant_v1_1_7,../../../../my_sim.gen/source
 design_dds_xlconstant_0_0.v,verilog,xil_defaultlib,../../../../mySim.gen/sources_1/bd/design_dds/ip/design_dds_xlconstant_0_0/sim/design_dds_xlconstant_0_0.v,
 xlslice_v1_0_vl_rfs.v,verilog,xlslice_v1_0_2,../../../../my_sim.gen/sources_1/bd/design_dds/ipshared/11d0/hdl/xlslice_v1_0_vl_rfs.v,
 design_dds_xlslice_1_1.v,verilog,xil_defaultlib,../../../../mySim.gen/sources_1/bd/design_dds/ip/design_dds_xlslice_1_1/sim/design_dds_xlslice_1_1.v,
-design_dds_xlslice_0_0.v,verilog,xil_defaultlib,../../../../mySim.gen/sources_1/bd/design_dds/ip/design_dds_xlslice_0_0/sim/design_dds_xlslice_0_0.v,
 design_dds.v,verilog,xil_defaultlib,../../../../mySim.gen/sources_1/bd/design_dds/sim/design_dds.v,
 glbl.v,Verilog,xil_defaultlib,glbl.v

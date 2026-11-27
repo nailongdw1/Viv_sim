@@ -87,7 +87,6 @@ vlog -work xlslice_v1_0_2  -v2k5 \
 
 vlog -work xil_defaultlib  -v2k5 \
 "../../../../mySim.gen/sources_1/bd/design_dds/ip/design_dds_xlslice_1_1/sim/design_dds_xlslice_1_1.v" \
-"../../../../mySim.gen/sources_1/bd/design_dds/ip/design_dds_xlslice_0_0/sim/design_dds_xlslice_0_0.v" \
 "../../../../mySim.gen/sources_1/bd/design_dds/sim/design_dds.v" \
 
 vlog -work xil_defaultlib \

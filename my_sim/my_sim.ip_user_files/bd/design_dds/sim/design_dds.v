@@ -1,7 +1,7 @@
 //Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-//Date        : Sun Nov  1 14:05:28 2026
+//Date        : Mon Nov  2 14:03:33 2026
 //Host        : LAPTOP-G7S5V53H running 64-bit major release  (build 9200)
 //Command     : generate_target design_dds.bd
 //Design      : design_dds
@@ -23,15 +23,14 @@ module Demodulator_imp_1DSD5LK
 
   wire aclk_0_1;
   wire [15:0]carrier_scale_0_dout;
-  wire [47:0]fir_compiler_0_m_axis_data_tdata;
+  wire [15:0]fir_compiler_0_m_axis_data_tdata;
   wire [31:0]mult_gen_0_P;
   wire [31:0]mult_gen_0_P1;
   wire rst_n_1;
   wire [0:0]xlconstant_0_dout;
-  wire [15:0]xlslice_0_Dout;
   wire [15:0]xlslice_1_Dout;
 
-  assign AM_out[15:0] = xlslice_0_Dout;
+  assign AM_out[15:0] = fir_compiler_0_m_axis_data_tdata;
   assign aclk_0_1 = aclk_0;
   assign carrier_scale_0_dout = sin_1M[15:0];
   assign mult_gen_0_P = sin_modu[31:0];
@@ -49,9 +48,6 @@ module Demodulator_imp_1DSD5LK
         .P(mult_gen_0_P1));
   design_dds_xlconstant_0_0 xlconstant_0
        (.dout(xlconstant_0_dout));
-  design_dds_xlslice_0_0 xlslice_0
-       (.Din(fir_compiler_0_m_axis_data_tdata),
-        .Dout(xlslice_0_Dout));
   design_dds_xlslice_1_1 xlslice_1
        (.Din(mult_gen_0_P),
         .Dout(xlslice_1_Dout));
@@ -111,7 +107,7 @@ module Modulator_imp_1QZ5NNK
         .P(mult_gen_0_P));
 endmodule
 
-(* CORE_GENERATION_INFO = "design_dds,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_dds,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=12,numReposBlks=10,numNonXlnxBlks=0,numHierBlks=2,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=2,numPkgbdBlks=0,bdsource=USER,synth_mode=OOC_per_IP}" *) (* HW_HANDOFF = "design_dds.hwdef" *) 
+(* CORE_GENERATION_INFO = "design_dds,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_dds,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=11,numReposBlks=9,numNonXlnxBlks=0,numHierBlks=2,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=2,numPkgbdBlks=0,bdsource=USER,synth_mode=OOC_per_IP}" *) (* HW_HANDOFF = "design_dds.hwdef" *) 
 module design_dds
    (AM_out,
     aclk_0,

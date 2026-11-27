@@ -56,7 +56,6 @@
 -endlib
 -makelib xcelium_lib/xil_defaultlib \
   "../../../../mySim.gen/sources_1/bd/design_dds/ip/design_dds_xlslice_1_1/sim/design_dds_xlslice_1_1.v" \
-  "../../../../mySim.gen/sources_1/bd/design_dds/ip/design_dds_xlslice_0_0/sim/design_dds_xlslice_0_0.v" \
   "../../../../mySim.gen/sources_1/bd/design_dds/sim/design_dds.v" \
 -endlib
 -makelib xcelium_lib/xil_defaultlib \
